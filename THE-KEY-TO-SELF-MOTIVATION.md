@@ -1,4 +1,4 @@
-# MOTIVATION
+# THE KEY TO SELF-MOTIVATION
 Motivational quotes can help you reach your potential each day. Sure, they’re just words. But they’re positive words. And if you’re on the verge of giving up or struggling to push yourself to the next level, sometimes that’s just what you need. So whether you’re trying to finish a project, start a new side hustle, or hit that big life goal, knowing how to motivate yourself and train your brain for success can help. So, let’s dive into what is motivation, how to motivate yourself, and the motivational quotes of the day that’ll get you back on track. These motivational quotes will give you the jumpstart your day needs, so just own it.
 
 #### WHAT IS MOTIVATION?
