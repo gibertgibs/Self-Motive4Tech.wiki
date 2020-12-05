@@ -32,5 +32,21 @@ Zig Ziglar
 “I was thinking one day and I realized that if I just had somebody behind me all the way to motivate me I could make a big difference. Nobody came along like that so I just became that person for myself.”
 Anonymous
 
+who wait, but only the things left by those who hustle.”― Abraham Lincoln
+“Everything comes to him who hustles while he waits.”― Thomas Edison
+
+“Every sucessful person in the world is a hustler one way or another. We all hustle to get where we need to be. Only a fool would sit around and wait on another man to feed him.” ― K’wan
+
+“Invest in your dreams. Grind now. Shine later.” – Unknown
+“Hustlers don’t sleep, they nap.” – Unknown
+
+“Greatness only comes before hustle in the dictionary.” – Ross Simmonds
+
+“Without hustle, talent will only carry you so far.” – Gary Vaynerchuk
+
+“Work like there is someone working twenty four hours a day to take it away from you.” – Mark Cuban
+
+“Hustle in silence and let your success make the noise.” – Unknown
+
 Some days you wake up motivated and ready to go. And some days things feel heavy as you arise and it is hard to get going and find that inner drive. So you just have to do it for yourself.
 
