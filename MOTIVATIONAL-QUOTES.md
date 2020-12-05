@@ -4,6 +4,9 @@ Motivational quotes can help you reach your potential each day. Sure, they’re 
 #### WHAT IS MOTIVATION?
 Motivation is your desire to do something with your personal life, at work, in school, in sports, or in any hobbies. Having the motivation to do something can help you achieve your big goals and dreams, whatever they may be.
 
+#### WHAT IS SELF-MOTIVATION?
+Self-motivation is the force that keeps pushing us to go on – it's our internal drive to achieve, produce, develop, and keep moving forward. When you think you're ready to quit something, or you just don't know how to start, your self-motivation is what pushes you to go on. This repository project will let you identify yourself, and guide you through.
+
 Knowing how to motivate yourself can help you accomplish anything you set your mind to, so let’s get to that next.
 
  #### How to Motivate Yourself: 3 Simple Tricks
