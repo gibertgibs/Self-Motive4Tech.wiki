@@ -1,4 +1,4 @@
-### EIGHT WAYS TO USE TECHNOLOGY AS A MOTIVATION TO KEEP YOUR TECH MOTIVE GOING.
+# KEY TO MOTIVATION THROUGH TECH
 
 **Rain Rain**
 
@@ -46,4 +46,4 @@ If you struggle to stay focused and present in the moment, the Forest app can be
 
 The more trees you plant, the more points you earn towards planing a real tree. You can also grow your own forest within the app that you can see as a visual reminder of your progress focusing in the moment over the past days, weeks, and months. Through using this mindful app, over 325,000 trees have already been planted by spending the virtual coins that users have earned through putting down their phones.
 
-If you are looking for a cute, visual way to stop scrolling 
+If you are looking for a cute, visual way to stop scrolling through social media or checking just one more Whatsapp message while you should be working, Forest is a great way to keep focused whilst earning points towards giving something back.
